@@ -1,0 +1,21 @@
+{
+  "name": "frontend-decryptor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Toolkit to scan frontend bundles for encryption functions and to decrypt captured payloads using session data.",
+  "scripts": {
+    "scan": "node tools/scan-encryption.js",
+    "decrypt": "node tools/decrypt-payload-1.js",
+    "instrument": "node tools/instrument-bundle.js"
+  },
+  "dependencies": {
+    "acorn": "^8.12.1",
+    "acorn-walk": "^8.3.2",
+    "chalk": "^5.3.0",
+    "crypto-js": "^4.2.0",
+    "glob": "^10.4.5",
+    "jsdom": "^24.1.0"
+  }
+}
+

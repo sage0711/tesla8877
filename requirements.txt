@@ -1,0 +1,12 @@
+# Core
+requests==2.32.3
+python-dateutil==2.9.0.post0
+pytz==2024.1
+
+# Google Sheets API (used when writing to Google Sheets)
+google-api-python-client==2.136.0
+google-auth==2.34.0
+google-auth-oauthlib==1.2.1
+
+# Utilities
+tenacity==9.0.0

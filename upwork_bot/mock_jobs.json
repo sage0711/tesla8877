@@ -1,0 +1,41 @@
+[
+	{
+		"job_id": "12345",
+		"title": "Build a Python scraper for e-commerce site",
+		"url": "https://www.upwork.com/jobs/~0123456789abcdef",
+		"posted_at": "2025-08-15T10:30:00Z",
+		"job_type": "fixed",
+		"budget": 300.0,
+		"hourly_min": null,
+		"hourly_max": null,
+		"skills": ["Python", "Scrapy", "Web Scraping"],
+		"client_country": "United States",
+		"connects_required": 6
+	},
+	{
+		"job_id": "67890",
+		"title": "Google Sheets API automation for reporting",
+		"url": "https://www.upwork.com/jobs/~0abcdef123456789",
+		"posted_at": "2025-08-16T12:45:00Z",
+		"job_type": "hourly",
+		"budget": null,
+		"hourly_min": 20.0,
+		"hourly_max": 35.0,
+		"skills": ["Google Sheets", "Python", "API Integration"],
+		"client_country": "Canada",
+		"connects_required": 4
+	},
+	{
+		"job_id": "11223",
+		"title": "Node.js developer for REST API",
+		"url": "https://www.upwork.com/jobs/~0aaaaaaabbbbbbbb",
+		"posted_at": "2025-08-17T08:00:00Z",
+		"job_type": "hourly",
+		"budget": null,
+		"hourly_min": 30.0,
+		"hourly_max": 50.0,
+		"skills": ["Node.js", "Express", "REST APIs"],
+		"client_country": "India",
+		"connects_required": 2
+	}
+]
